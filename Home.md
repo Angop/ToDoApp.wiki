@@ -2,5 +2,5 @@
 
 
 We have two diagrams that outline our project:
-[Class Diagram]()
-[Use-Case Diagram]()
+- [Class Diagram](https://github.com/Angop/ToDoApp/wiki/Class-Diagram)
+- [Use-Case Diagram](https://github.com/Angop/ToDoApp/wiki/Use-Case-Diagram)
